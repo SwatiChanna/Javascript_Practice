@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script type="text/javascript">
+    alert("Welcome to the Page");
+    //foreach loop 
+    let array=[2,3,4,5,6];
+    
+    //reduce method 
+    const output=array.reduce((rest,curr)=>{
+        return rest+curr;
+    })
+    console.log(output);
+
+    //filter method 
+    let ne=array.filter((val)=>{
+     return val%2==0;
+    })
+    console.log(ne);
+
+    //map method 
+    let newval= nums.map((val) =>{
+       // console.log(val);
+       return val;
+    });
+    console.log(newval);
+
+    arr.forEach((num)=> {
+        console.log(num*num);
+    });
+</script>
+</html>

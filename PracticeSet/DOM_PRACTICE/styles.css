@@ -1,0 +1,11 @@
+.box{
+    size: 50px;
+    height: 100px;
+    width: 100px;
+    border: 1px solid blue;
+    background-color: aqua;
+    text-align: center;
+    margin: 5px;
+    margin-block-start: 1;
+
+}

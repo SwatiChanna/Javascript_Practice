@@ -1,0 +1,31 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script type="text/javascript">
+    alert("Welcome to the Page");
+    let n=prompt("Enter any number :");
+    let arr=[];
+
+    for(let i=1;i<n;i++)
+{
+    arr[i-1]=i;
+}
+
+    const output=arr.reduce((rest,curr)=>{
+        return rest+curr;
+    })
+    console.log("Sum=",output);
+
+    const factorial=arr.reduce((rest,curr)=>{
+        return rest*curr;
+    })
+    console.log("Factorial=",factorial);
+    
+</script>
